@@ -1,7 +1,7 @@
 # 🏠 서울 집사 AI (Seoul Jipsa AI)
 
 > **서울 청년 및 1인 가구를 위한 AI 주거 계약 길잡이**  
-> 2025 새싹 해커톤 쓱싹 - 팀 수상한디
+> 2025 새싹 해커톤 - 팀 수상한디
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-0.1+-green.svg)](https://www.langchain.com/)
@@ -254,6 +254,6 @@ MIT License
 
 ## 👥 팀 수상한디
 
-문의: [GitHub Issues](https://github.com/YOUR_USERNAME/seoul-jipsa-ai/issues)
+문의: [GitHub Issues](https://github.com/codingdarin/seoul-jipsa-ai/issues)
 
 **함께 만드는 안전한 청년 주거 🏠**
