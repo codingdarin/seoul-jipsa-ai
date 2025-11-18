@@ -1,0 +1,35 @@
+{
+  "sample_contracts": [
+    {
+      "id": 1,
+      "address": "서울시 강남구 역삼동 826-12",
+      "property_type": "오피스텔",
+      "deposit": 300000000,
+      "monthly_rent": 0,
+      "contract_type": "전세",
+      "area": 20.0,
+      "special_terms": [
+        "조기 퇴실 시 보증금의 10% 위약금",
+        "반려동물 사육 금지"
+      ],
+      "penalty_clause": "계약 해지 시 보증금의 10% 위약금",
+      "expected_score": 68
+    },
+    {
+      "id": 2,
+      "address": "서울시 마포구 상암동 1654",
+      "property_type": "빌라",
+      "deposit": 180000000,
+      "monthly_rent": 0,
+      "contract_type": "전세",
+      "area": 18.0,
+      "special_terms": [],
+      "penalty_clause": "표준약관에 따름",
+      "expected_score": 85
+    }
+  ],
+  "api_endpoints": {
+    "molit": "http://openapi.molit.go.kr/OpenAPI_ToolInstallPackage/service/rest/RTMSOBJSvc",
+    "kakao": "https://dapi.kakao.com/v2/local"
+  }
+}
